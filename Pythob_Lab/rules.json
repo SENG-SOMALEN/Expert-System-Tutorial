@@ -1,0 +1,26 @@
+[
+    {
+        "rule_id": "R01",
+        "version": 1,
+        "status": "draft",
+        "knowledge_id": "K01",
+        "source_ids": ["S01"],
+        "reviewer": null,
+        "reviewed_at": null,
+        "conditions": {
+            "exercise_id": "AGE_NEXT",
+            "error_type": "TypeError",
+            "operation": "add",
+            "left_type": "str",
+            "right_type": "int",
+            "goal": "next_age"
+        },
+
+        "conclusion": {
+            "diagnosis": "AGE_TEXT_PLUS_INT",
+            "cause": "The code adds text to an integer.",
+            "hints": [ "Check the type of age.", "input() returns text.", "Convert valid integer text before adding."],
+            "lesson_id": "PY_TYPES"
+        }
+    }
+]
